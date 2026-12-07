@@ -162,6 +162,8 @@ Never describe a manuscript as published or accepted without confirmation.
 
 Maintain version history and document significant changes.
 
+Licensing: final documents and research authored by the repository owner are licensed under CC BY 4.0 (see `LICENSE` and README Section 10). Do not add drafts to the repository until the author releases them. When a journal, publisher, or funder requires a different license for an article, state that license in the article and its metadata. Do not apply CC BY 4.0 to software code; the code license is pending a separate decision. Do not change the license or its scope without the owner's authorization.
+
 ## 11. Writing and Documentation Standards
 
 Use clear, precise, formal, and objective academic or technical language.
