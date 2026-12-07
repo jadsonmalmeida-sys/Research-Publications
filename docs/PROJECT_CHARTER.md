@@ -54,7 +54,7 @@ Research into structured, standardized, auditable, and interoperable investigati
 
 ### 5.7 Investigative Operating Models
 
-Research related to the development, documentation, evaluation, and potential institutional applicability of the Data-Driven Investigative Operating Model (DDIOM).
+Research that examines, documents, and evaluates the Data-Driven Investigative Operating Model (DDIOM) as a reference methodology, including its potential institutional applicability. The methodology itself is defined in the DDIOM project. Research in this repository does not claim institutional adoption or validation unless supported by documented evidence.
 
 ## 6. Types of Publications
 
@@ -114,11 +114,28 @@ Its areas of research may relate to:
 
 - **DDIOM:** Research into investigative operating models and standardized investigative methodologies.
 - **Public Safety AI:** Research and development of artificial intelligence applications in public safety.
-- **Lumen:** Digital data intelligence and analytical software.
+- **Lumen:** Digital data intelligence software, currently in a testing phase. Its integration status with other portfolio projects has not been verified; no integration is documented in this repository's materials, and none should be assumed.
 - **Trace:** Anti-money laundering and financial intelligence software.
 - **Ethos:** Corporate compliance, governance, and risk management software.
 
 These relationships provide opportunities for research and knowledge exchange. They do not imply that every project has already generated validated research findings or publications.
+
+### 9.1 Scope and Boundaries
+
+- Research-Publications organizes and disseminates approved scientific and technical work. It is not a research and development environment for other projects.
+- It does not define the DDIOM methodology. DDIOM is defined and maintained in its own project and is referenced here as a reference methodology.
+- It does not replace the DDIOM methodology repository or other project-specific repositories intended for research and software development.
+- Mentioning a project in this repository does not, by itself, indicate integration between projects, institutional adoption, operational deployment, or validated results.
+
+### 9.2 Inclusion of Results from Other Projects
+
+Results or findings from other portfolio projects may be included only when all of the following conditions are met:
+
+1. The responsible project owners have approved their inclusion.
+2. Appropriate authorization for public dissemination has been obtained.
+3. The original development stage, sources, limitations, and validation status are preserved and stated.
+
+Sensitive information, confidential records, personal data, and raw operational or investigative data must not be included. Examples must use synthetic or properly anonymized data.
 
 ## 10. Publication Management
 

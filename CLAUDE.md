@@ -32,7 +32,7 @@ Research may address:
 - Financial and asset intelligence.
 - Anti-money laundering analysis.
 - Data-driven investigative processes.
-- The development and evaluation of DDIOM.
+- Research on DDIOM as a reference methodology (the methodology is defined in the DDIOM project, not in this repository).
 
 These areas define the repository's scope and do not imply that research or publications have already been completed.
 
@@ -40,9 +40,9 @@ These areas define the repository's scope and do not imply that research or publ
 
 The broader professional portfolio includes:
 
-- **DDIOM:** Investigative operating model and methodology.
+- **DDIOM:** Reference investigative operating model and methodology, defined and maintained in its own project. The materials reviewed make no claim of institutional adoption or validation.
 - **Public Safety AI:** Research and development of AI applications in public safety.
-- **Lumen:** Digital data intelligence and analytical software.
+- **Lumen:** Digital data intelligence software, currently in a testing phase. Its integration status with other portfolio projects has not been verified; no integration is documented in this repository's materials, and none should be assumed.
 - **Trace:** Anti-money laundering and financial intelligence software.
 - **Ethos:** Corporate compliance, governance, and risk management software.
 
@@ -51,6 +51,8 @@ Research-Publications is the scientific and technical knowledge dissemination co
 Do not assume that a software capability constitutes a scientifically validated result.
 
 Do not claim that a project has achieved institutional adoption, operational deployment, or measurable impact without documented evidence.
+
+Scope summary: this repository disseminates approved research only. It does not define the DDIOM methodology. It does not replace the DDIOM methodology repository or other project-specific repositories intended for research and software development. Include results from other projects only with the owners' approval and appropriate authorization for publication, preserving stage, sources, limitations, and validation status. Never include sensitive information, confidential records, personal data, or raw operational or investigative data; use synthetic or properly anonymized data in examples. Full rules: `docs/PROJECT_CHARTER.md`, §9.1–9.2.
 
 ## 5. Scientific Integrity
 

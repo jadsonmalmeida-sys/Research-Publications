@@ -37,7 +37,7 @@ Research on standardized investigative workflows, data correlation, analytical p
 
 ### DDIOM
 
-Research and publications related to the Data-Driven Investigative Operating Model, including its conceptual foundations, operational framework, governance, and institutional adoption.
+Research and publications that examine the Data-Driven Investigative Operating Model (DDIOM) as a reference methodology, including its conceptual foundations, governance considerations, and potential institutional applicability. DDIOM is defined and maintained in its own project; this repository does not define the methodology, and its inclusion here does not indicate institutional adoption or validation.
 
 ## 3. Types of Publications
 
@@ -89,15 +89,15 @@ No confidential investigative information or protected personal data should be p
 
 ## 6. Relationship with Other Initiatives
 
-Research-Publications serves as the intellectual and scientific documentation environment for research associated with complementary initiatives, including:
+Research-Publications disseminates approved research related to the following separate projects of the same professional portfolio. It does not define the DDIOM methodology. It does not replace the DDIOM methodology repository or other project-specific repositories intended for research and software development. Results from other projects are included only with the approval of their owners and appropriate authorization for publication. See the [Project Charter](docs/PROJECT_CHARTER.md#91-scope-and-boundaries) for the full scope and boundaries.
 
 - **DDIOM:** Data-Driven Investigative Operating Model.
 - **Public Safety AI:** Artificial Intelligence research and development for public safety.
-- **Lumen:** Digital intelligence and data analysis.
+- **Lumen:** Digital data intelligence software, currently in a testing phase. Its integration status with other portfolio projects has not been verified; no integration is documented in this repository's materials, and none should be assumed.
 - **Trace:** Financial intelligence and anti-money laundering.
 - **Ethos:** Corporate compliance, governance, and risk management.
 
-Publications may address these initiatives individually or explore their broader methodological and technological connections.
+Publications may address these projects individually or discuss methodological relationships between them. Such discussion should not be read as evidence of technical integration between the projects.
 
 ## 7. Repository Structure
 
@@ -122,6 +122,8 @@ Research-Publications/
 This repository is being established as the central environment for organizing and disseminating future research and publications.
 
 Materials will be added as they are developed, reviewed, and prepared for appropriate public dissemination.
+
+The licensing terms for repository content are pending definition.
 
 ## 9. Long-Term Vision
 
