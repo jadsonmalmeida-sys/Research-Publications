@@ -131,7 +131,7 @@ Research related to DDIOM must distinguish between conceptual proposals, documen
 Research-Publications may document scientific and technical knowledge related to:
 
 - **Public Safety AI:** Artificial intelligence research and applications in public safety.
-- **Lumen:** Digital data intelligence and analytical capabilities.
+- **Lumen:** Digital data intelligence software, currently in a testing phase. Its integration status with other portfolio projects has not been verified; no integration is documented in this repository's materials, and none should be assumed.
 - **Trace:** Anti-money laundering and financial intelligence.
 - **Ethos:** Compliance, governance, and risk management.
 
