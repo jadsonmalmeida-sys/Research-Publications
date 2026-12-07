@@ -151,8 +151,11 @@ Each publication should include appropriate metadata whenever applicable:
 - References.
 - Version or publication status.
 - Relevant identifiers or external publication links, when available.
+- License (CC BY 4.0 by default, or the license required by a journal, publisher, or funder).
 
 Drafts, working papers, submitted manuscripts, accepted publications, and published works must be clearly distinguished.
+
+Drafts are not published in this repository until they are released by the author. Final documents and research authored by the repository owner are licensed under CC BY 4.0 unless a journal, publisher, or funder requires a different license for a specific article. Licensing scope and exceptions are described in Section 10 of the [README](../README.md#10-license).
 
 ## 11. Current Status
 

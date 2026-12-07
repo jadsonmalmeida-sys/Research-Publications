@@ -123,13 +123,34 @@ This repository is being established as the central environment for organizing a
 
 Materials will be added as they are developed, reviewed, and prepared for appropriate public dissemination.
 
-The licensing terms for repository content are pending definition.
+Licensing terms are described in Section 10.
 
 ## 9. Long-Term Vision
 
 The long-term vision is to build a consistent body of scientific and technical work that contributes to the advancement of Artificial Intelligence, data-driven investigative methodologies, and responsible technological innovation in public safety.
 
 Through research, documentation, and knowledge dissemination, this repository seeks to support professional development, academic engagement, and the exchange of knowledge.
+
+## 10. License
+
+Copyright © 2026 Jadson Muniz de Almeida.
+
+Unless otherwise stated, final documents and research authored by Jadson Muniz de Almeida and published in this repository are licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). The full license text is provided in [LICENSE](LICENSE).
+
+### Scope
+
+- **Covered:** final documents and research authored by Jadson Muniz de Almeida and published in this repository, including this README, `CLAUDE.md`, and the documents in `docs/`.
+- **Drafts:** drafts are not published in this repository until they are released by the author. Once released and published here, they are covered by this policy unless an exception below applies.
+- **Third-party material:** quotations, figures, data, and other material by third parties, including content from other portfolio projects included under Section 9.2 of the [Project Charter](docs/PROJECT_CHARTER.md#92-inclusion-of-results-from-other-projects), remain subject to their own terms and are not licensed under CC BY 4.0 by this repository unless explicitly stated.
+- **Code:** CC BY 4.0 does not apply to software code. The license for any code will be decided separately when code is added to the repository.
+
+### Exceptions for Articles
+
+An article may be published under a different license when a journal, publisher, or funder requires it. In that case:
+
+- the applicable license is stated in the article itself and in its accompanying metadata or notice;
+- that license prevails over this repository's default license for that article only;
+- the exception does not change the license of any other content in this repository.
 
 ---
 
